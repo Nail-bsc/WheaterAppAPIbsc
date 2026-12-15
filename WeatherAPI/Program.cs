@@ -5,6 +5,7 @@ namespace WeatherAPI
     {
         public static void Main(string[] args)
         {
+            //buildPipeline test
             var builder = WebApplication.CreateBuilder(args);
 
             // Add services to the container.
